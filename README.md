@@ -1,0 +1,5 @@
+I'm a junior computer science student at Kent State University with a concentration in cybersecurity. I'm especially interested in network security and secure software development.
+
+I work part-time as the IT Support Lead for a Domino's franchise near my home. I manage the store's network, keep a device inventory for PCI DSS compliance, and handle most issues in-house, which has cut our support tickets with corporate IT to fewer than two a year. I also built an app that reduced uniform infractions by 70%.
+
+Outside of work and class, I run a homelab on Proxmox and am active in HacKSU, the computer science club on campus. I placed 4th in the Kent Hack It capture-the-flag (CTF) competition in October and was invited to join the leadership team as Director of Lesson Development, starting in Spring 2027. In this role, I'll be building hands-on lessons for other CS students to learn new skills and connect with classmates.

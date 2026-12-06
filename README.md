@@ -1,7 +1,7 @@
-## Hi, I'm William 
+# Hi, I'm William 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MiA3MiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNjIgNjJINTEuMzJWNDMuOGMwLTQuOTktMS45LTcuNzgtNS44NS03Ljc4LTQuMyAwLTYuNTQgMi45LTYuNTQgNy43OFY2MmgtMTAuM1YyNy4zM2gxMC4zVjMyczMuMS01LjczIDEwLjQ1LTUuNzNjNy4zNiAwIDEyLjYyIDQuNSAxMi42MiAxMy43OHpNMTYuMzUgMjIuOEE2LjM3IDYuMzcgMCAwIDEgMTAgMTYuNGMwLTMuNTQgMi44NC02LjQgNi4zNS02LjRzNi4zNSAyLjg2IDYuMzUgNi40YzAgMy41My0yLjg0IDYuNC02LjM1IDYuNE0xMS4wMyA2MmgxMC43NFYyNy4zM0gxMS4wM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/wdiz25) [![Resume](https://img.shields.io/badge/Resume-maroon?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xOSAzSDVjLTEuMSAwLTIgLjktMiAydjE0YzAgMS4xLjkgMiAyIDJoMTRjMS4xIDAgMi0uOSAyLTJWNWMwLTEuMS0uOS0yLTItMm0tNSAxNEg3di0yaDd6bTMtNEg3di0yaDEwem0wLTRIN1Y3aDEweiIvPjwvc3ZnPg%3D%3D)](William_Disman_Resume.pdf)
 
-I'm a junior computer science student at Kent State University with a concentration in cybersecurity. I'm especially interested in network security and secure software development.
+I'm a computer science student at Kent State University with a concentration in cybersecurity. I'm especially interested in network security and secure software development.
 
 I work part-time as the IT Support Lead for a Domino's franchise near my home. I manage the store's network, keep a device inventory for PCI DSS compliance, and handle most issues in-house, which has cut our support tickets with corporate IT to fewer than two a year. I also built an app that reduced uniform infractions by 70%.
 
